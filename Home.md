@@ -34,3 +34,6 @@ There are multiple assets required for the game Battleship. Below is a list of a
 * Splash effect
 * Explosion effect
 * 4 images of different sized ships
+
+
+[[images/GSF.jpg]]
