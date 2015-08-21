@@ -4,7 +4,10 @@
  * Sana
  * Mazen
 
+##Overview of the Gameplay
+* Game is designed for two people, has a plastic base with click on ships for each individual. No technology involved. Anyone that knows how to speak can pretty much play   
 
+##Gameplay
 
 
 
