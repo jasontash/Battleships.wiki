@@ -12,5 +12,14 @@
 
 
 
-6. Assets
-There are multiple images and sound required 
+#6. Assets
+There are multiple assets required for the game Battleship. Below is a list of all the images and sounds required:
+#####Sounds
+* More than one variant of explosion sounds
+* Splash sound
+* Sound for winning and another for losing
+
+#####Images
+* Water base
+* Splash effect
+* Explosion effect
